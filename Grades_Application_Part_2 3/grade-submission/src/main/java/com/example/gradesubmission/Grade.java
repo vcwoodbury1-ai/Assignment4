@@ -1,25 +1,37 @@
 package com.example.gradesubmission;
 
 public class Grade {
-    private String name;
+    private String firstName;
+    private String lastName;
     private String subject;
     private String score;
+    private String grade;
 
-    public Grade(String name, String subject, String score) {
-        this.name = name;
+    public Grade(String firstName, String lastName, String subject, String score, String grade) {
+        this.firstName = firstName;
+        this.lastName = lastName;
         this.subject = subject;
         this.score = score;
+        this.grade = grade;
     }
 
     public Grade() {
     }
 
-    public String getName() {
-        return this.name;
+    public String getFirstName() {
+        return this.firstName;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setFirstName(String firstName) {
+        this.firstName = firstName;
+    }
+
+    public String getLastName() {
+        return this.lastName;
+    }
+
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
     }
 
     public String getSubject() {
@@ -36,5 +48,13 @@ public class Grade {
 
     public void setScore(String score) {
         this.score = score;
+    }
+
+    public String getGrade() {
+        return this.grade;
+    }
+
+    public void setGrade(String grade) {
+        this.grade = grade;
     }
 }

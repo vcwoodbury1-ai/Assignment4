@@ -11,6 +11,8 @@ public class Grade {
     @NotBlank(message = "Subject cannot be blank")
     private String subject;
     private String score;
+    @NotBlank(message = "Minor cannot be blank")
+    private String minor;
     private String id;
 
     public Grade() {
@@ -39,6 +41,14 @@ public class Grade {
 
     public void setScore(String score) {
         this.score = score;
+    }
+
+    public String getMinor() {
+        return minor;
+    }
+
+    public void setMinor(String minor) {
+        this.minor = minor;
     }
 
     public String getId() {
